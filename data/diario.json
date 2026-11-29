@@ -1,7 +1,18 @@
 {
- "actualizado": "2026-11-27",
+ "actualizado": "2026-11-29",
  "nota": "Diario de campaña: cada movimiento con una lectura de a quién favorece y por qué. 'impacto' va de -2 (muy negativo) a +2 (muy positivo) para el actor señalado; es una lectura (C), no un dato.",
  "entradas": [
+  {
+   "fecha": "2026-11-29",
+   "titulo": "Jornada electoral: mesas constituidas e incidencias puntuales con el DNI digital, según el Gobierno e Interior",
+   "que": "Según el Gobierno, las 61.033 mesas electorales se constituyeron y la jornada transcurre con normalidad. Fuentes de Interior informaron de incidencias en algunos colegios con el uso del DNI digital, que utilizan por primera vez unas elecciones generales y que la Policía Nacional está resolviendo. En Barbate (Cádiz), la Junta Electoral de Zona amplió hasta las 20:30 el horario de una mesa por su retraso en la apertura.",
+   "lectura": "Incidencias logísticas sin efecto conocido sobre el resultado; los datos proceden del Gobierno y de fuentes de Interior. Nivel A (elDiario.es y 20minutos)",
+   "actores": [],
+   "src": [
+    "https://www.eldiario.es/politica/participacion-elecciones-generales-dispara-45-54-cinco-puntos-14-00-horas_1_13702104.html",
+    "https://www.20minutos.es/nacional/incidencias-algunos-colegios-electorales-por-uso-dni-digital-para-votar-este-29n_7067218_0.html"
+   ]
+  },
   {
    "fecha": "2026-11-27",
    "titulo": "Abascal cierra la campaña de Vox en la Plaza de Toros de Valencia y advierte de posibles «trampas» o «violencia» en las elecciones",
