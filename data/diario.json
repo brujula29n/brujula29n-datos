@@ -4,6 +4,17 @@
  "entradas": [
   {
    "fecha": "2026-11-29",
+   "titulo": "Interior: la participación a las 14:00 se sitúa en torno al 45,7 %, más de cinco puntos por encima de 2023",
+   "que": "Según el primer avance del Ministerio del Interior, la participación a las 14:00 fue de alrededor del 45,7 %, frente al 40,48 % a la misma hora en las generales de 2023. Ambos medios lo señalan como la cifra más alta a esa hora en unas generales.",
+   "lectura": "Dato oficial de avance de Interior; las dos fuentes difieren en la centésima (45,71 % y 45,74 %), posiblemente por el porcentaje de mesas computadas. Nivel A (El Español y elDiario.es)",
+   "actores": [],
+   "src": [
+    "https://www.elespanol.com/espana/politica/20261129/participacion-record-horas-alcanza-cifra-alta-elecciones-democracia-hora/1003744476615_0.html",
+    "https://www.eldiario.es/politica/participacion-elecciones-generales-dispara-45-54-cinco-puntos-14-00-horas_1_13702104.html"
+   ]
+  },
+  {
+   "fecha": "2026-11-29",
    "titulo": "Jornada electoral: mesas constituidas e incidencias puntuales con el DNI digital, según el Gobierno e Interior",
    "que": "Según el Gobierno, las 61.033 mesas electorales se constituyeron y la jornada transcurre con normalidad. Fuentes de Interior informaron de incidencias en algunos colegios con el uso del DNI digital, que utilizan por primera vez unas elecciones generales y que la Policía Nacional está resolviendo. En Barbate (Cádiz), la Junta Electoral de Zona amplió hasta las 20:30 el horario de una mesa por su retraso en la apertura.",
    "lectura": "Incidencias logísticas sin efecto conocido sobre el resultado; los datos proceden del Gobierno y de fuentes de Interior. Nivel A (elDiario.es y 20minutos)",
