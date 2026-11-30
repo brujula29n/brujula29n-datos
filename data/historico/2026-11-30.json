@@ -173,8 +173,8 @@
   "PNV": "Idoia Sagastizabal (Bizkaia) y Maribel Vaquero (Gipuzkoa)"
  },
  "diario": {
-  "n": 400,
-  "ultimo": "Pedro Sánchez dimite como secretario general del PSOE y no recogerá su acta de diputado"
+  "n": 401,
+  "ultimo": "Las acusaciones populares que coordina HazteOir piden al juez retirar el pasaporte a Begoña Gómez tras la dimisión de Sánchez"
  },
  "casas": [
   "40dB 2026-09-02",
@@ -287,7 +287,7 @@
  "cambios": [
   {
    "tipo": "diario",
-   "texto": "2 movimientos nuevos en el diario. Último: Pedro Sánchez dimite como secretario general del PSOE y no recogerá su acta de diputado."
+   "texto": "3 movimientos nuevos en el diario. Último: Las acusaciones populares que coordina HazteOir piden al juez retirar el pasaporte a Begoña Gómez tras la dimisión de Sánchez."
   }
  ]
 }
