@@ -1,7 +1,50 @@
 {
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "nota": "Diario de campaña: cada movimiento con una lectura de a quién favorece y por qué. 'impacto' va de -2 (muy negativo) a +2 (muy positivo) para el actor señalado; es una lectura (C), no un dato.",
   "entradas": [
+    {
+      "fecha": "2026-11-30",
+      "titulo": "Pedro Sánchez dimite como secretario general del PSOE y no recogerá su acta de diputado",
+      "que": "Tras la derrota del 29N, Sánchez renunció a la secretaría general del PSOE y anunció que no recogerá su acta de diputado. Sigue como presidente del Gobierno en funciones hasta la investidura del nuevo presidente.",
+      "lectura": "Hecho confirmado por dos medios legibles. Nivel A (ABC y 20minutos)",
+      "actores": [
+        {
+          "id": "PSOE",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.abc.es/espana/psoe-parte-homenaje-sanchez-exigencia-autocritica-tras-20261130140024-nt.html",
+        "https://www.20minutos.es/nacional/dimite-sanchez-directo-elecciones-generales-espana-2026-resultados-29-noviembre-reacciones-ultima-hora-29n_7067135_6.html"
+      ]
+    },
+    {
+      "fecha": "2026-11-29",
+      "titulo": "El PP gana las elecciones con 132 escaños y suma mayoría absoluta con Vox (52) y UPN (2); el PSOE baja a 116",
+      "que": "Según el escrutinio provisional, el PP obtiene 132 diputados y Vox 52 (19 más que en 2023); con los 2 de UPN suman 186, diez por encima de la mayoría absoluta de 176. El PSOE se queda en 116 (cinco menos que en 2023). Entre los demás grupos, ERC obtiene 11 escaños y el PNV baja a 3, con lo que pierde el grupo parlamentario propio.",
+      "lectura": "Resultado provisional (falta el escrutinio general del 2 de diciembre, con el voto CERA). La web oficial de Interior no es accesible desde aquí; las cifras proceden de medios que citan el escrutinio, y solo se recogen las que coinciden en al menos dos. Nivel B (20minutos, elDiario.es, El País, El Mundo y El Español)",
+      "actores": [
+        {
+          "id": "PP",
+          "impacto": 0
+        },
+        {
+          "id": "VOX",
+          "impacto": 0
+        },
+        {
+          "id": "PSOE",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.20minutos.es/nacional/espana-vota-cambio-unas-elecciones-generales-con-una-participacion-historica_7067349_0.html",
+        "https://www.eldiario.es/politica/abascal-crece-52-escanos-sera-clave-gobernar-pp_1_13703203.html",
+        "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-entrega-el-poder-al-pp-y-vox-con-una-participacion-historica.html",
+        "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c6f07fc6c83e3348b458e.html",
+        "https://www.elespanol.com/espana/politica/20261130/derecha-nacionalista-paga-caro-apoyo-sanchez-junts-cae-escanos-pnv-no-grupo-parlamentario/1003744476961_0.html"
+      ]
+    },
     {
       "fecha": "2026-11-29",
       "titulo": "Interior: la participación a las 14:00 se sitúa en torno al 45,7 %, más de cinco puntos por encima de 2023",

@@ -344,7 +344,7 @@
     {
       "fecha": "2026-11-29",
       "titulo": "DÍA DE LAS ELECCIONES",
-      "detalle": "Colegios abiertos de 9:00 a 20:00.",
+      "detalle": "Colegios abiertos de 9:00 a 20:00. Resultado provisional: PP 132, PSOE 116, Vox 52, UPN 2 (PP+Vox+UPN: 186, mayoría absoluta en 176).",
       "tipo": "voto",
       "estado": "hecho",
       "src": "https://www.vozpopuli.com/espana/calendario-de-las-elecciones-generales-2026-cuando-son-el-voto-por-correo-disolucion-de-las-cortes-y-seleccion-de-las-mesas-electorales.html"
@@ -352,7 +352,7 @@
     {
       "fecha": "2026-12-02",
       "titulo": "Escrutinio general (voto CERA incluido)",
-      "detalle": "Tercer día tras la votación, en las Juntas Electorales Provinciales (art. 103).",
+      "detalle": "Tercer día tras la votación, en las Juntas Electorales Provinciales (art. 103). Incluye el voto CERA, que puede mover algún escaño ajustado; después, proclamación de electos.",
       "tipo": "legal",
       "estado": "previsto",
       "src": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-8463"
@@ -368,7 +368,7 @@
     {
       "fecha": "2027-01-15",
       "titulo": "Ronda de consultas del Rey e investidura (estimación)",
-      "detalle": "La Constitución no fija plazo para la primera votación; una vez celebrada, si no hay investidura en dos meses, se disuelven las Cortes (art. 99.5). Fecha orientativa.",
+      "detalle": "Tras constituirse las Cortes, el Rey consulta a los grupos y propone candidato; con el resultado provisional, PP, Vox y UPN suman mayoría absoluta para investir a Feijóo en primera votación si votan juntos. La Constitución no fija plazo para la primera votación (art. 99). Fecha orientativa.",
       "tipo": "legal",
       "estado": "estimado",
       "src": "https://www.infobae.com/espana/agencias/2026/10/05/el-decreto-de-convocatoria-pondra-fecha-a-la-constitucion-de-las-cortes-que-sera-antes-de-navidad/"
