@@ -350,6 +350,14 @@
       "src": "https://www.vozpopuli.com/espana/calendario-de-las-elecciones-generales-2026-cuando-son-el-voto-por-correo-disolucion-de-las-cortes-y-seleccion-de-las-mesas-electorales.html"
     },
     {
+      "fecha": "2026-12-01",
+      "titulo": "Cese del Gobierno; queda en funciones",
+      "detalle": "El BOE publica los Reales Decretos 1084 y 1085/2026: cese del presidente y de los miembros del Gobierno, que sigue en funciones hasta la toma de posesión del nuevo (art. 101 CE).",
+      "tipo": "legal",
+      "estado": "hecho",
+      "src": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25185"
+    },
+    {
       "fecha": "2026-12-02",
       "titulo": "Escrutinio general (voto CERA incluido)",
       "detalle": "Tercer día tras la votación, en las Juntas Electorales Provinciales (art. 103). Incluye el voto CERA, que puede mover algún escaño ajustado; después, proclamación de electos.",
