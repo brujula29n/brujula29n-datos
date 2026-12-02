@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-02",
  "dias": [
+  {
+   "fecha": "2026-12-02",
+   "items": [
+    {
+     "tipo": "diario",
+     "texto": "1 movimiento nuevo en el diario. Último: PP y Vox aún no han empezado a negociar formalmente: ambos hablan de «discreción» y Vox quiere cerrar primero el acuerdo programático.",
+     "texto_en": "1 new entry in the campaign log (in Spanish)."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-01",
    "items": [
@@ -856,44 +866,6 @@
      "tipo": "diario",
      "texto": "6 movimientos nuevos en el diario. Último: Puente anuncia en la Diputación Permanente su dimisión como ministro de Transportes y renuncia a ir en las listas del PSOE.",
      "texto_en": "6 new entries in the campaign log (in Spanish)."
-    }
-   ]
-  },
-  {
-   "fecha": "2026-11-02",
-   "items": [
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: Hamalgama Métrica 2026-10-28.",
-     "texto_en": "New poll: Hamalgama Métrica 2026-10-28."
-    },
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: NC Report 2026-10-29.",
-     "texto_en": "New poll: NC Report 2026-10-29."
-    },
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: Target Point 2026-10-30.",
-     "texto_en": "New poll: Target Point 2026-10-30."
-    },
-    {
-     "tipo": "escanos",
-     "texto": "PP: proyección de 136 a 138 escaños.",
-     "delta": 2,
-     "partido": "PP",
-     "texto_en": "PP: projection from 136 to 138 seats."
-    },
-    {
-     "tipo": "escanos",
-     "texto": "PP+Vox pasa de 205 a 207 escaños proyectados (mayoría: 176).",
-     "delta": 2,
-     "texto_en": "PP+Vox moves from 205 to 207 projected seats (majority: 176)."
-    },
-    {
-     "tipo": "diario",
-     "texto": "4 movimientos nuevos en el diario. Último: Podemos, con Montero, pide la dimisión de Puente y propone «renacionalizar» el sistema ferroviario.",
-     "texto_en": "4 new entries in the campaign log (in Spanish)."
     }
    ]
   }
@@ -2383,6 +2355,32 @@
   },
   {
    "fecha": "2026-12-01",
+   "media": {
+    "PP": 30.7,
+    "PSOE": 28.82,
+    "VOX": 18.28,
+    "SUMAR": 6.45,
+    "PODEMOS": 1.42,
+    "SALF": 1.59
+   },
+   "escanos": {
+    "PP": 129,
+    "PSOE": 118,
+    "VOX": 65,
+    "SUMAR": 8,
+    "PODEMOS": 0
+   },
+   "ppvox": 194,
+   "probs": {
+    "pp_vox": 87.5,
+    "pp_solo": 0.0,
+    "psoe_bloque": 9.4,
+    "bloqueo": 3.1
+   },
+   "n_encuestas": 107
+  },
+  {
+   "fecha": "2026-12-02",
    "media": {
     "PP": 30.7,
     "PSOE": 28.82,
