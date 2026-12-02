@@ -4,6 +4,22 @@
   "entradas": [
     {
       "fecha": "2026-12-02",
+      "titulo": "Sánchez niega en un comunicado cualquier implicación en la trama del caso Leire Díez y critica haber sido investigado «sin ninguna garantía ni control»",
+      "que": "Horas después de conocerse el informe de la UCO, el presidente en funciones afirmó que nunca se ha reunido con las personas citadas ni ha tratado con ellas los temas que se le atribuyen, calificó de «absolutamente falsas» las valoraciones del informe y dijo estar «muy tranquilo, porque la verdad se impone siempre».",
+      "lectura": "Es la respuesta del afectado al informe policial; ni el informe ni el comunicado son una resolución judicial. Sánchez se presume inocente. Nivel A (El Mundo y ABC)",
+      "actores": [
+        {
+          "id": "PSOE",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.elmundo.es/espana/2026/12/02/6b1064cee9cf4a1b538b4597.html",
+        "https://www.abc.es/espana/sanchez-tacha-absolutamente-falsas-indagaciones-uco-niega-20261202201234-nt.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-02",
       "titulo": "La UCO pide al juez Pedraz que investigue la relación de Pedro Sánchez con la trama del caso Leire Díez",
       "que": "En un informe enviado al juez de la Audiencia Nacional Santiago Pedraz, la UCO sostiene que Sánchez tendría «un papel relevante y de responsabilidad» en su relación con la organización investigada y que haría falta abrir una investigación sobre él. Como sigue aforado, esa decisión correspondería al Tribunal Supremo.",
       "lectura": "Es un informe policial con indicios, no una imputación: decide el juez y, por el aforamiento, el Supremo. Sánchez no está investigado ni condenado y se presume inocente. Nivel A (El Mundo, ABC, elDiario.es y El Español)",
