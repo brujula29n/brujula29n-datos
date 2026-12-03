@@ -4,6 +4,22 @@
   "entradas": [
     {
       "fecha": "2026-12-03",
+      "titulo": "Una jueza rechaza la denuncia de Begoña Gómez contra el PP por un vídeo hecho con IA y lo enmarca en la libertad de expresión en campaña",
+      "que": "En un auto, la magistrada considera que los hechos denunciados —un vídeo publicado por el PP en X durante la precampaña que usaba la imagen y una simulación de la voz de Gómez— «no son constitutivos de tipo penal alguno» y quedan dentro del derecho a la libertad de expresión. Gómez había presentado la denuncia en octubre.",
+      "lectura": "Resolución judicial de archivo; cabe recurso. Nivel A (El Mundo y 20minutos)",
+      "actores": [
+        {
+          "id": "PP",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.elmundo.es/espana/2026/12/03/6b11a52afc6c8318558b45b7.html",
+        "https://www.20minutos.es/nacional/una-jueza-rechaza-denuncia-begona-gomez-pp-por-su-video-con-ia-enmarca-libertad-expresion-campana_7069452_0.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-03",
       "titulo": "El Tribunal de Cuentas deniega su opinión sobre las cuentas de Vox de 2021 y 2022 por limitaciones en la fiscalización",
       "que": "En un adelanto de su informe sobre la contabilidad de los partidos de 2021 y 2022, el Tribunal afirma que las limitaciones al alcance de la fiscalización le han impedido obtener «evidencia suficiente y adecuada» para opinar sobre si las cuentas de Vox reflejan su imagen fiel, por lo que la opinión es «denegada». La decisión no fue unánime y se anuncia un voto particular. También deniega la opinión sobre las cuentas del PDeCAT.",
       "lectura": "Es un informe de fiscalización contable, no una resolución sancionadora ni penal; el informe completo aún no se ha publicado. Nivel A (El Mundo y 20minutos)",
