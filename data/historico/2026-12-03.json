@@ -173,8 +173,8 @@
   "PNV": "Idoia Sagastizabal (Bizkaia) y Maribel Vaquero (Gipuzkoa)"
  },
  "diario": {
-  "n": 408,
-  "ultimo": "Los secretarios generales del PSOE acuerdan que Francina Armengol presida la gestora tras la dimisión de Sánchez, con Rebeca Torró como coordinadora"
+  "n": 410,
+  "ultimo": "Feijóo y Abascal se reunieron el miércoles para abrir la negociación del nuevo Gobierno y acuerdan mantenerla en secreto"
  },
  "casas": [
   "40dB 2026-09-02",
@@ -287,7 +287,7 @@
  "cambios": [
   {
    "tipo": "diario",
-   "texto": "1 movimiento nuevo en el diario. Último: Los secretarios generales del PSOE acuerdan que Francina Armengol presida la gestora tras la dimisión de Sánchez, con Rebeca Torró como coordinadora."
+   "texto": "3 movimientos nuevos en el diario. Último: Feijóo y Abascal se reunieron el miércoles para abrir la negociación del nuevo Gobierno y acuerdan mantenerla en secreto."
   }
  ]
 }
