@@ -4,6 +4,22 @@
   "entradas": [
     {
       "fecha": "2026-12-03",
+      "titulo": "El Tribunal de Cuentas deniega su opinión sobre las cuentas de Vox de 2021 y 2022 por limitaciones en la fiscalización",
+      "que": "En un adelanto de su informe sobre la contabilidad de los partidos de 2021 y 2022, el Tribunal afirma que las limitaciones al alcance de la fiscalización le han impedido obtener «evidencia suficiente y adecuada» para opinar sobre si las cuentas de Vox reflejan su imagen fiel, por lo que la opinión es «denegada». La decisión no fue unánime y se anuncia un voto particular. También deniega la opinión sobre las cuentas del PDeCAT.",
+      "lectura": "Es un informe de fiscalización contable, no una resolución sancionadora ni penal; el informe completo aún no se ha publicado. Nivel A (El Mundo y 20minutos)",
+      "actores": [
+        {
+          "id": "VOX",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.elmundo.es/espana/2026/12/03/6b1172f5fdddffc64a8b45b2.html",
+        "https://www.20minutos.es/nacional/tribunal-cuentas-suspende-vox-por-no-reflejar-alcance-real-sus-cuentas_7069338_0.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-03",
       "titulo": "Anticorrupción pide al juez interrogar a Cerdán, Leire Díez y Pérez Dolset antes de decidir sobre una posible imputación de Sánchez",
       "que": "En su informe al juez Santiago Pedraz, las fiscales del caso consideran que, antes de decidir si se eleva al Supremo una exposición razonada contra Sánchez (aforado), deben tomarse declaración como investigados a Santos Cerdán, Leire Díez y Javier Pérez Dolset. Por ahora no apoyan la petición de la UCO de dirigir la investigación contra el presidente en funciones.",
       "lectura": "La Fiscalía aplaza la cuestión; la decisión corresponde al juez y, en su caso, al Supremo. Sánchez no está imputado y se presume inocente, como el resto de mencionados. Nivel A (El Mundo, ABC y elDiario.es)",
