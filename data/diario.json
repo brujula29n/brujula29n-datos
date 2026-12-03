@@ -4,6 +4,22 @@
   "entradas": [
     {
       "fecha": "2026-12-02",
+      "titulo": "Los secretarios generales del PSOE acuerdan que Francina Armengol presida la gestora tras la dimisión de Sánchez, con Rebeca Torró como coordinadora",
+      "que": "Según fuentes del PSOE citadas por la prensa, la secretaria de Organización en funciones, Rebeca Torró, se reunió con los secretarios generales territoriales y acordaron por unanimidad que Armengol presida la gestora, en la que estarán representadas todas las federaciones. La gestora debe salir de un Comité Federal y pilotará el partido hasta el congreso extraordinario que elija nueva dirección.",
+      "lectura": "Acuerdo interno según fuentes del partido; falta su aprobación formal en el Comité Federal y la fecha del congreso sigue abierta. Nivel B (El Mundo y ABC)",
+      "actores": [
+        {
+          "id": "PSOE",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.elmundo.es/espana/2026/12/02/6b10889fe4d4d851768b45b8.html",
+        "https://www.abc.es/espana/via-armengol-impone-gestora-psoe-torro-coordinadora-20261202191134-nt.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-02",
       "titulo": "Sánchez niega en un comunicado cualquier implicación en la trama del caso Leire Díez y critica haber sido investigado «sin ninguna garantía ni control»",
       "que": "Horas después de conocerse el informe de la UCO, el presidente en funciones afirmó que nunca se ha reunido con las personas citadas ni ha tratado con ellas los temas que se le atribuyen, calificó de «absolutamente falsas» las valoraciones del informe y dijo estar «muy tranquilo, porque la verdad se impone siempre».",
       "lectura": "Es la respuesta del afectado al informe policial; ni el informe ni el comunicado son una resolución judicial. Sánchez se presume inocente. Nivel A (El Mundo y ABC)",
