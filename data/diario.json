@@ -4,6 +4,22 @@
   "entradas": [
     {
       "fecha": "2026-12-04",
+      "titulo": "Vox vuelve a los actos del Día de la Constitución en el Congreso, pero Abascal no acudirá",
+      "que": "Vox enviará representantes a los actos del domingo 6 de diciembre tras años de ausencia, pero su presidente no irá. Fuentes del partido dicen que Abascal está ocupado en la negociación del programa de Gobierno y que no tiene «ningún interés en coincidir» con Sánchez.",
+      "lectura": "Decisión del propio partido, comunicada por sus fuentes. Nivel A (20minutos y ABC)",
+      "actores": [
+        {
+          "id": "VOX",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.20minutos.es/nacional/santiago-abascal-no-ira-los-actos-dia-constitucion-congreso-para-no-coincidir-con-pedro-sanchez_7070040_0.html",
+        "https://www.abc.es/espana/vox-regresa-institucionalidad-dia-constitucion-congreso-20261205203858-nt.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-04",
       "titulo": "El Supremo rechaza tramitar la querella de Vox contra Sánchez y Bolaños por el informe de la UCO",
       "que": "En una providencia, el presidente de la Sala de lo Penal, Andrés Martínez Arrieta, considera que el escrito no contiene la «relación circunstanciada de hechos» que exige la ley y que es «una transcripción parcial» de un informe policial dirigido a otro órgano judicial, por lo que no procede tramitarlo, sin perjuicio de que Vox pueda personarse en esa causa.",
       "lectura": "Decisión judicial de no tramitar, por defectos formales; no se pronuncia sobre el fondo. Sánchez y Bolaños se presumen inocentes. Nivel A (El Mundo y elDiario.es)",
