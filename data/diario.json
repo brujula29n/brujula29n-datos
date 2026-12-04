@@ -4,6 +4,17 @@
   "entradas": [
     {
       "fecha": "2026-12-04",
+      "titulo": "Ione Belarra convoca un congreso extraordinario de Podemos en marzo y no optará a seguir como secretaria general",
+      "que": "Tras el resultado del 29N, Belarra anunció la convocatoria de una asamblea extraordinaria para marzo; fuentes del partido confirman que no se presentará a la reelección y que seguirá al frente hasta entonces. Irene Montero, candidata, ya había anunciado la noche electoral que deja la política institucional.",
+      "lectura": "Decisión interna anunciada por el propio partido. Nivel A (El Mundo y elDiario.es)",
+      "actores": [],
+      "src": [
+        "https://www.elmundo.es/espana/2026/12/04/6b12b1abe4d4d8b53f8b45bf.html",
+        "https://www.eldiario.es/politica/convoca-congreso-extraordinario-marzo-sustituir-belarra-lider_1_13717107.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-04",
       "titulo": "El Gobierno de Melilla estudia impugnar el resultado del 29N en la ciudad ante la Junta Electoral",
       "que": "Fuentes del Ejecutivo autónomo que preside Juan José Imbroda (PP) dicen estar recopilando datos sobre lo que consideran irregularidades en varias mesas y estudiar «todas las vías» jurídicas, incluida la impugnación, cuyo plazo vence este viernes. Las versiones difieren: una fuente lo da por hecho y otra dice que aún no está decidido. El viernes, el PP de Melilla anunció en un comunicado que presentará un escrito ante la Junta Electoral con los «hechos observados» y que su equipo jurídico estudia si podrían constituir irregularidades electorales.",
       "lectura": "Son sospechas de una parte; ninguna junta electoral ni juzgado ha constatado irregularidades y no consta aún ningún recurso presentado. Nivel B (ABC, El Español y El Mundo)",
