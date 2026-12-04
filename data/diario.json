@@ -4,6 +4,46 @@
   "entradas": [
     {
       "fecha": "2026-12-04",
+      "titulo": "El Supremo rechaza tramitar la querella de Vox contra Sánchez y Bolaños por el informe de la UCO",
+      "que": "En una providencia, el presidente de la Sala de lo Penal, Andrés Martínez Arrieta, considera que el escrito no contiene la «relación circunstanciada de hechos» que exige la ley y que es «una transcripción parcial» de un informe policial dirigido a otro órgano judicial, por lo que no procede tramitarlo, sin perjuicio de que Vox pueda personarse en esa causa.",
+      "lectura": "Decisión judicial de no tramitar, por defectos formales; no se pronuncia sobre el fondo. Sánchez y Bolaños se presumen inocentes. Nivel A (El Mundo y elDiario.es)",
+      "actores": [
+        {
+          "id": "VOX",
+          "impacto": 0
+        },
+        {
+          "id": "PSOE",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.elmundo.es/espana/2026/12/04/6b12bfd7e85ecefe4f8b459b.html",
+        "https://www.eldiario.es/politica/supremo-rechaza-plano-peticion-vox-imputar-sanchez-bolanos-informe-uco_1_13717204.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-04",
+      "titulo": "La Fiscalía de Madrid abre diligencias preprocesales por la denuncia del PSOE contra el abogado del PP y la editora de Okdiario por los supuestos ofrecimientos a Koldo García",
+      "que": "La denuncia del PSOE se basa en el relato de Koldo García, que afirmó que el abogado del PP le ofreció costear su defensa y dinero a cambio de información contra Sánchez. La Fiscalía Provincial, que la recibió de la Fiscalía General, abrió diligencias el 27 de noviembre; tras sus pesquisas decidirá si presenta o no querella. Feijóo ha negado esos ofrecimientos.",
+      "lectura": "Diligencias previas de la Fiscalía, no una imputación judicial; los denunciados se presumen inocentes. Nivel A (El Mundo y 20minutos)",
+      "actores": [
+        {
+          "id": "PP",
+          "impacto": 0
+        },
+        {
+          "id": "PSOE",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.elmundo.es/espana/2026/12/04/6b12bc68e4d4d8014f8b45bb.html",
+        "https://www.20minutos.es/nacional/fiscalia-madrid-abre-diligencias-por-denuncia-psoe-contra-pp-por-ofrecimiento-dinero-koldo_7069861_0.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-04",
       "titulo": "Ione Belarra convoca un congreso extraordinario de Podemos en marzo y no optará a seguir como secretaria general",
       "que": "Tras el resultado del 29N, Belarra anunció la convocatoria de una asamblea extraordinaria para marzo; fuentes del partido confirman que no se presentará a la reelección y que seguirá al frente hasta entonces. Irene Montero, candidata, ya había anunciado la noche electoral que deja la política institucional.",
       "lectura": "Decisión interna anunciada por el propio partido. Nivel A (El Mundo y elDiario.es)",
