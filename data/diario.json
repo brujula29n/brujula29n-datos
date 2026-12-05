@@ -4,6 +4,22 @@
   "entradas": [
     {
       "fecha": "2026-12-04",
+      "titulo": "El voto exterior (CERA) da al PSOE un escaño en A Coruña que el BNG había obtenido el 29N",
+      "que": "Al cerrarse el recuento del voto de los residentes en el extranjero en A Coruña, el PSOE suma un diputado más en la provincia a costa del BNG, que se queda con dos en Galicia. Con ese cambio, el PSOE pasaría de 116 a 117 escaños. El escrutinio general sigue en otras provincias con escaños ajustados, como Asturias.",
+      "lectura": "Datos de recuento en juntas provinciales citados por la prensa; el resultado oficial definitivo llegará con la proclamación de electos. La mayoría de PP, Vox y UPN no cambia. Nivel B (El Español y 20minutos)",
+      "actores": [
+        {
+          "id": "PSOE",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.elespanol.com/espana/20261204/voto-cera-da-escano-psoe-coruna-sube-arrebata-bng-queda-diputados/1003744485020_0.html",
+        "https://www.20minutos.es/nacional/psoe-dispara-voto-cera-asi-van-resultados-recuento-voto-extranjero-mas-abultado-historia_7070069_0.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-04",
       "titulo": "Vox vuelve a los actos del Día de la Constitución en el Congreso, pero Abascal no acudirá",
       "que": "Vox enviará representantes a los actos del domingo 6 de diciembre tras años de ausencia, pero su presidente no irá. Fuentes del partido dicen que Abascal está ocupado en la negociación del programa de Gobierno y que no tiene «ningún interés en coincidir» con Sánchez.",
       "lectura": "Decisión del propio partido, comunicada por sus fuentes. Nivel A (20minutos y ABC)",
@@ -72,7 +88,7 @@
     {
       "fecha": "2026-12-04",
       "titulo": "El Gobierno de Melilla estudia impugnar el resultado del 29N en la ciudad ante la Junta Electoral",
-      "que": "Fuentes del Ejecutivo autónomo que preside Juan José Imbroda (PP) dicen estar recopilando datos sobre lo que consideran irregularidades en varias mesas y estudiar «todas las vías» jurídicas, incluida la impugnación, cuyo plazo vence este viernes. Las versiones difieren: una fuente lo da por hecho y otra dice que aún no está decidido. El viernes, el PP de Melilla anunció en un comunicado que presentará un escrito ante la Junta Electoral con los «hechos observados» y que su equipo jurídico estudia si podrían constituir irregularidades electorales.",
+      "que": "Fuentes del Ejecutivo autónomo que preside Juan José Imbroda (PP) dicen estar recopilando datos sobre lo que consideran irregularidades en varias mesas y estudiar «todas las vías» jurídicas, incluida la impugnación, cuyo plazo vence este viernes. Las versiones difieren: una fuente lo da por hecho y otra dice que aún no está decidido. El viernes, el PP de Melilla anunció en un comunicado que presentará un escrito ante la Junta Electoral con los «hechos observados» y que su equipo jurídico estudia si podrían constituir irregularidades electorales. Según El Español, el escrito se presentó el viernes ante la Junta Electoral Provincial.",
       "lectura": "Son sospechas de una parte; ninguna junta electoral ni juzgado ha constatado irregularidades y no consta aún ningún recurso presentado. Nivel B (ABC, El Español y El Mundo)",
       "actores": [
         {
@@ -83,7 +99,8 @@
       "src": [
         "https://www.abc.es/espana/melilla-avisa-junta-electoral-impugnara-elecciones-ciudad-20261204214710-nt.html",
         "https://www.elespanol.com/espana/politica/20261204/gobierno-melilla-estudia-impugna-elecciones-hechos-irregulares-desvelo-espanol/1003744483382_0.html",
-        "https://www.elmundo.es/espana/2026/12/04/6b1291d2fdddff9d0c8b4573.html"
+        "https://www.elmundo.es/espana/2026/12/04/6b1291d2fdddff9d0c8b4573.html",
+        "https://www.elespanol.com/espana/politica/20261205/pp-melilla-presenta-escrito-junta-electoral-esclarecer-todas-anomalias-detectadas/1003744484390_0.html"
       ]
     },
     {
