@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-06",
  "dias": [
+  {
+   "fecha": "2026-12-06",
+   "items": [
+    {
+     "tipo": "diario",
+     "texto": "1 movimiento nuevo en el diario. Último: Feijóo espera cerrar el acuerdo de programa con Vox antes del 23 de diciembre y ve «muy difícil» la investidura antes de Reyes.",
+     "texto_en": "1 new entry in the campaign log (in Spanish)."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-05",
    "items": [
@@ -768,53 +778,6 @@
      "tipo": "diario",
      "texto": "4 movimientos nuevos en el diario. Último: El Gobierno convoca el martes 10 la Comisión Interministerial de Inmigración por la llegada de cayucos a Canarias.",
      "texto_en": "4 new entries in the campaign log (in Spanish)."
-    }
-   ]
-  },
-  {
-   "fecha": "2026-11-06",
-   "items": [
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: Celeste-Tel 2026-11-03.",
-     "texto_en": "New poll: Celeste-Tel 2026-11-03."
-    },
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: SW Demoscopia 2026-11-05.",
-     "texto_en": "New poll: SW Demoscopia 2026-11-05."
-    },
-    {
-     "tipo": "media",
-     "texto": "PP baja en la media: 31,0 % → 30,7 %.",
-     "delta": -0.3,
-     "partido": "PP",
-     "texto_en": "PP falls in the poll average: 31.0% → 30.7%."
-    },
-    {
-     "tipo": "media",
-     "texto": "PSOE sube en la media: 26,9 % → 27,4 %.",
-     "delta": 0.5,
-     "partido": "PSOE",
-     "texto_en": "PSOE rises in the poll average: 26.9% → 27.4%."
-    },
-    {
-     "tipo": "escanos",
-     "texto": "PSOE: proyección de 110 a 112 escaños.",
-     "delta": 2,
-     "partido": "PSOE",
-     "texto_en": "PSOE: projection from 110 to 112 seats."
-    },
-    {
-     "tipo": "escanos",
-     "texto": "PP+Vox pasa de 203 a 201 escaños proyectados (mayoría: 176).",
-     "delta": -2,
-     "texto_en": "PP+Vox moves from 203 to 201 projected seats (majority: 176)."
-    },
-    {
-     "tipo": "diario",
-     "texto": "5 movimientos nuevos en el diario. Último: Sánchez retoma la precampaña en Valencia: defiende la dimisión de Puente y pide movilizar el voto el 29-N.",
-     "texto_en": "5 new entries in the campaign log (in Spanish)."
     }
    ]
   }
@@ -2408,6 +2371,32 @@
   },
   {
    "fecha": "2026-12-05",
+   "media": {
+    "PP": 30.7,
+    "PSOE": 28.82,
+    "VOX": 18.28,
+    "SUMAR": 6.45,
+    "PODEMOS": 1.42,
+    "SALF": 1.59
+   },
+   "escanos": {
+    "PP": 129,
+    "PSOE": 118,
+    "VOX": 65,
+    "SUMAR": 8,
+    "PODEMOS": 0
+   },
+   "ppvox": 194,
+   "probs": {
+    "pp_vox": 87.5,
+    "pp_solo": 0.0,
+    "psoe_bloque": 9.4,
+    "bloqueo": 3.1
+   },
+   "n_encuestas": 107
+  },
+  {
+   "fecha": "2026-12-06",
    "media": {
     "PP": 30.7,
     "PSOE": 28.82,
