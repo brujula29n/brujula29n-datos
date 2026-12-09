@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "dias": [
+  {
+   "fecha": "2026-12-09",
+   "items": [
+    {
+     "tipo": "diario",
+     "texto": "2 movimientos nuevos en el diario. Último: Vox recurre el escrutinio del voto exterior (CERA) en todas las provincias y se retrasa la entrega de credenciales a diputados.",
+     "texto_en": "2 new entries in the campaign log (in Spanish)."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-08",
    "items": [
@@ -718,36 +728,6 @@
      "tipo": "diario",
      "texto": "7 movimientos nuevos en el diario. Último: El Gobierno recurrirá al Constitucional 20 artículos de la ley valenciana pactada por el PP y Vox, incluida la «prioridad nacional».",
      "texto_en": "7 new entries in the campaign log (in Spanish)."
-    }
-   ]
-  },
-  {
-   "fecha": "2026-11-09",
-   "items": [
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: 40dB 2026-11-04.",
-     "texto_en": "New poll: 40dB 2026-11-04."
-    },
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: Data10 2026-11-03.",
-     "texto_en": "New poll: Data10 2026-11-03."
-    },
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: GAD3 2026-11-05.",
-     "texto_en": "New poll: GAD3 2026-11-05."
-    },
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: NC Report 2026-11-05.",
-     "texto_en": "New poll: NC Report 2026-11-05."
-    },
-    {
-     "tipo": "diario",
-     "texto": "5 movimientos nuevos en el diario. Último: El PP acepta que la Academia de la Televisión organice los debates; propone cara a cara el 16-N y debate a cuatro o cinco el 26-N.",
-     "texto_en": "5 new entries in the campaign log (in Spanish)."
     }
    ]
   }
@@ -2419,6 +2399,32 @@
   },
   {
    "fecha": "2026-12-08",
+   "media": {
+    "PP": 30.7,
+    "PSOE": 28.82,
+    "VOX": 18.28,
+    "SUMAR": 6.45,
+    "PODEMOS": 1.42,
+    "SALF": 1.59
+   },
+   "escanos": {
+    "PP": 129,
+    "PSOE": 118,
+    "VOX": 65,
+    "SUMAR": 8,
+    "PODEMOS": 0
+   },
+   "ppvox": 194,
+   "probs": {
+    "pp_vox": 87.5,
+    "pp_solo": 0.0,
+    "psoe_bloque": 9.4,
+    "bloqueo": 3.1
+   },
+   "n_encuestas": 107
+  },
+  {
+   "fecha": "2026-12-09",
    "media": {
     "PP": 30.7,
     "PSOE": 28.82,
