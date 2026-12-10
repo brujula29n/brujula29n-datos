@@ -4,6 +4,22 @@
   "entradas": [
     {
       "fecha": "2026-12-09",
+      "titulo": "El juez Pedraz separa en una pieza propia la investigación de las supuestas cloacas del PSOE, con 15 investigados",
+      "que": "En un auto, el juez de la Audiencia Nacional considera que esa línea de la instrucción, nacida del caso SEPI, es un «bloque fáctico diferenciado» y la investigará de forma autónoma; constan como investigadas 15 personas, entre ellas Santos Cerdán, Leire Díez y Javier Pérez Dolset. Las declaraciones de los principales investigados se prevén para enero, antes de que el juez decida sobre la petición de la UCO respecto a Sánchez.",
+      "lectura": "Decisión de organización procesal; no imputa a Sánchez, que sigue aforado y se presume inocente, como todos los investigados. Nivel A (El Mundo y 20minutos)",
+      "actores": [
+        {
+          "id": "PSOE",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.elmundo.es/espana/2026/12/09/6b193de3e9cf4a5b1d8b457e.html",
+        "https://www.20minutos.es/nacional/juez-allana-camino-ante-una-posible-imputacion-sanchez-supremo-podria-investigar-las-cloacas-sin-asumir-caso-sepi_7071312_0.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-09",
       "titulo": "La fundación de Vox, Disenso, presidida por Abascal, aboga por una coalición de Gobierno con el PP",
       "que": "En un editorial, Disenso sostiene que el 29N abre una «oportunidad histórica» que «solo una coalición bien entendida sabrá aprovechar». Vox, en cambio, no ha aclarado si pedirá entrar en el Gobierno y ha aplazado esa decisión hasta cerrar el acuerdo de programa con el PP.",
       "lectura": "Posición de la fundación del partido, no una decisión formal de Vox. Nivel A (El Mundo y 20minutos)",
@@ -21,7 +37,7 @@
     {
       "fecha": "2026-12-09",
       "titulo": "Vox recurre el escrutinio del voto exterior (CERA) en todas las provincias y se retrasa la entrega de credenciales a diputados",
-      "que": "Vox presentó el 7 de diciembre recursos ante las juntas electorales provinciales contra las actas de escrutinio con voto CERA, alegando un aumento «desproporcionado» del voto exterior al PSOE. Mientras resuelve la Junta Electoral Central, al menos algún diputado electo no ha podido recoger su credencial.",
+      "que": "Vox presentó el 7 de diciembre recursos ante las juntas electorales provinciales contra las actas de escrutinio con voto CERA, alegando un aumento «desproporcionado» del voto exterior al PSOE. Mientras resuelve la Junta Electoral Central, al menos algún diputado electo no ha podido recoger su credencial. Algunas juntas provinciales rechazaron ya los recursos (en tres provincias, por presentarse fuera de plazo), y el Congreso retoma el jueves la recepción de credenciales.",
       "lectura": "Recurso de parte; ninguna junta ni tribunal ha constatado irregularidades en el voto exterior. El efecto inmediato es un retraso administrativo. Nivel A (El Mundo y ABC)",
       "actores": [
         {
@@ -31,7 +47,9 @@
       ],
       "src": [
         "https://www.elmundo.es/espana/2026/12/09/6b193cd8fc6c8319438b4593.html",
-        "https://www.abc.es/espana/vox-recurre-actas-voto-cera-provincias-junta-20261209115647-nt.html"
+        "https://www.abc.es/espana/vox-recurre-actas-voto-cera-provincias-junta-20261209115647-nt.html",
+        "https://www.elmundo.es/espana/2026/12/09/6b19a086fdddff040c8b45a6.html",
+        "https://www.eldiario.es/politica/vox-deja-congreso-vilo-ofensiva-voto-exterior_1_13725517.html"
       ]
     },
     {
