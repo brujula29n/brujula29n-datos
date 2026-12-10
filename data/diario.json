@@ -4,6 +4,26 @@
   "entradas": [
     {
       "fecha": "2026-12-10",
+      "titulo": "PP y Vox confirman las primeras reuniones presenciales de sus equipos: avanzan en el programa y aún no han tratado si habrá coalición",
+      "que": "En un comunicado conjunto con idéntico texto, ambos partidos afirman que sus equipos negociadores, cuya composición no revelan, se han reunido para definir las prioridades del futuro Gobierno, que «las conversaciones van en la línea correcta» y que «no se han abordado aún las fórmulas de colaboración», es decir, si Vox entrará en el Ejecutivo.",
+      "lectura": "Segundo comunicado conjunto en una semana; la cuestión de la coalición sigue abierta y no hay acuerdo firmado. Nivel A (El Mundo y 20minutos)",
+      "actores": [
+        {
+          "id": "PP",
+          "impacto": 0
+        },
+        {
+          "id": "VOX",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.elmundo.es/espana/2026/12/10/6b1addfffc6c8379328b45a9.html",
+        "https://www.20minutos.es/nacional/pp-vox-avanzan-un-programa-conjunto-sus-primeras-reuniones-presenciales-aplazan-debate-sobre-formar-coalicion_7071924_0.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-10",
       "titulo": "El PP reafirma que derogará las leyes de Amnistía y de Memoria Democrática y estudia cambiar la regulación del voto exterior",
       "que": "La portavoz del PP en el Congreso, Ester Muñoz, afirma en la Cope que su partido derogará ambas leyes cuando gobierne y que estudia revisar la instrucción del Ministerio de Justicia que amplió los beneficiarios de la llamada 'ley de nietos', tras el aumento del voto CERA.",
       "lectura": "Anuncio de intenciones de un futuro Gobierno, aún sin investidura ni texto legal; según ABC, la derogación de la amnistía no revertiría los efectos ya aplicados porque una norma penal desfavorable no es retroactiva. Nivel A (ABC y El Mundo)",
