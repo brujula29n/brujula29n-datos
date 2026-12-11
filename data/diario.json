@@ -4,6 +4,26 @@
   "entradas": [
     {
       "fecha": "2026-12-11",
+      "titulo": "El Gobierno en funciones pide a la UE aplazar la votación sobre las sanciones a Venezuela hasta que haya nuevo Ejecutivo, tras la exigencia de Feijóo de oponerse a levantarlas a Delcy Rodríguez",
+      "que": "Feijóo exigió a Sánchez rechazar la propuesta, que el Consejo de Asuntos Exteriores de la UE iba a votar el lunes, de excluir a Delcy Rodríguez de la lista de sancionados y prorrogar un año las medidas contra otros 68 dirigentes venezolanos. Moncloa no cambia su posición, pero pide aplazar la votación hasta que se forme Gobierno, con el mismo criterio que aplicó al Consejo Europeo; las sanciones vigentes expiran el 10 de enero.",
+      "lectura": "Segundo choque en la UE durante el traspaso de poderes tras el del Consejo Europeo; la decisión queda en manos de los socios europeos. Nivel A (20minutos y El Mundo)",
+      "actores": [
+        {
+          "id": "PSOE",
+          "impacto": 0
+        },
+        {
+          "id": "PP",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.20minutos.es/nacional/gobierno-funciones-pide-ue-aplazar-votacion-sobre-las-sanciones-delcy-rodriguez-hasta-que-feijoo-sea-investido_7072441_0.html",
+        "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-11",
       "titulo": "La Junta Electoral Central abre un segundo expediente sancionador a Silvia Intxaurrondo por sus críticas a Feijóo al final de la campaña",
       "que": "La JEC estima parcialmente una denuncia del PP por los comentarios de la presentadora de 'La hora de La 1' el 27 de noviembre, después de que Feijóo no acudiera a la entrevista prevista, y considera «en términos estrictamente provisionales» que podrían comprometer el deber de neutralidad informativa de los medios públicos.",
       "lectura": "Es la apertura de un expediente, no una sanción: la periodista podrá alegar antes de que la JEC resuelva. Nivel A (ABC y 20minutos)",
