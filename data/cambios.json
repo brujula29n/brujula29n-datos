@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "dias": [
+  {
+   "fecha": "2026-12-11",
+   "items": [
+    {
+     "tipo": "nada",
+     "texto": "Sin cambios relevantes respecto al día anterior.",
+     "texto_en": "No relevant changes since the previous day."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-10",
    "items": [
@@ -651,36 +661,6 @@
      "tipo": "diario",
      "texto": "8 movimientos nuevos en el diario. Último: Vox presenta su programa para el 29N: «prioridad nacional», «remigración» y militarizar la frontera de Ceuta.",
      "texto_en": "8 new entries in the campaign log (in Spanish)."
-    }
-   ]
-  },
-  {
-   "fecha": "2026-11-11",
-   "items": [
-    {
-     "tipo": "problema",
-     "texto": "Cifra clave de \"empleo salarios\" actualizada: 9,87 % → 10,18 %.",
-     "texto_en": "Key figure for \"empleo salarios\" updated: 9,87 % → 10,18 %."
-    },
-    {
-     "tipo": "partido",
-     "texto": "Sumar/FA: cabeza de lista Ada Colau (Barcelona) (antes Sin decidir (17 de octubre)).",
-     "texto_en": "Sumar/FA: lead candidate Ada Colau (Barcelona) (previously Sin decidir (17 de octubre))."
-    },
-    {
-     "tipo": "partido",
-     "texto": "Bildu: cabeza de lista Oskar Matute (Bizkaia) y Oihana Etxebarrieta (Gipuzkoa) (antes Por designar).",
-     "texto_en": "Bildu: lead candidate Oskar Matute (Bizkaia) y Oihana Etxebarrieta (Gipuzkoa) (previously Por designar)."
-    },
-    {
-     "tipo": "partido",
-     "texto": "PNV: cabeza de lista Idoia Sagastizabal (Bizkaia) y Maribel Vaquero (Gipuzkoa) (antes Sin candidato (Esteban no repite)).",
-     "texto_en": "PNV: lead candidate Idoia Sagastizabal (Bizkaia) y Maribel Vaquero (Gipuzkoa) (previously Sin candidato (Esteban no repite))."
-    },
-    {
-     "tipo": "diario",
-     "texto": "9 movimientos nuevos en el diario. Último: Dos miembros de Nuevas Generaciones del PP, heridos en Barakaldo durante una marcha de la huelga general; el PP lo denuncia.",
-     "texto_en": "9 new entries in the campaign log (in Spanish)."
     }
    ]
   }
@@ -2404,6 +2384,32 @@
   },
   {
    "fecha": "2026-12-10",
+   "media": {
+    "PP": 30.7,
+    "PSOE": 28.82,
+    "VOX": 18.28,
+    "SUMAR": 6.45,
+    "PODEMOS": 1.42,
+    "SALF": 1.59
+   },
+   "escanos": {
+    "PP": 129,
+    "PSOE": 118,
+    "VOX": 65,
+    "SUMAR": 8,
+    "PODEMOS": 0
+   },
+   "ppvox": 194,
+   "probs": {
+    "pp_vox": 87.5,
+    "pp_solo": 0.0,
+    "psoe_bloque": 9.4,
+    "bloqueo": 3.1
+   },
+   "n_encuestas": 107
+  },
+  {
+   "fecha": "2026-12-11",
    "media": {
     "PP": 30.7,
     "PSOE": 28.82,

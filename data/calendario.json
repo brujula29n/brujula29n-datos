@@ -362,8 +362,16 @@
       "titulo": "Escrutinio general (voto CERA incluido)",
       "detalle": "Las Juntas Electorales Provinciales hacen el escrutinio general con el voto CERA desde el viernes 4 y como máximo hasta el lunes 7 de diciembre. En A Coruña, el voto exterior pasa un escaño del BNG al PSOE; después, proclamación de electos y plazo de recursos.",
       "tipo": "legal",
-      "estado": "previsto",
+      "estado": "hecho",
       "src": "https://www.20minutos.es/nacional/psoe-dispara-voto-cera-asi-van-resultados-recuento-voto-extranjero-mas-abultado-historia_7070069_0.html"
+    },
+    {
+      "fecha": "2026-12-11",
+      "titulo": "La Junta Electoral Central estudia los recursos sobre Melilla y el voto exterior",
+      "detalle": "La JEC examina los recursos de PP y Vox para anular las elecciones en Melilla, que ya rechazaron las juntas territoriales y cuyo rechazo proponen ahora los letrados de la JEC, y los recursos de Vox contra el escrutinio del voto exterior.",
+      "tipo": "legal",
+      "estado": "previsto",
+      "src": "https://www.eldiario.es/politica/letrados-junta-electoral-central-proponen-rechazar-recurso-vox-pp-repetir-elecciones-melilla_1_13728626.html"
     },
     {
       "fecha": "2026-12-14",
