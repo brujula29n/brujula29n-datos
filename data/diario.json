@@ -4,6 +4,22 @@
   "entradas": [
     {
       "fecha": "2026-12-11",
+      "titulo": "La Junta Electoral Central abre un segundo expediente sancionador a Silvia Intxaurrondo por sus críticas a Feijóo al final de la campaña",
+      "que": "La JEC estima parcialmente una denuncia del PP por los comentarios de la presentadora de 'La hora de La 1' el 27 de noviembre, después de que Feijóo no acudiera a la entrevista prevista, y considera «en términos estrictamente provisionales» que podrían comprometer el deber de neutralidad informativa de los medios públicos.",
+      "lectura": "Es la apertura de un expediente, no una sanción: la periodista podrá alegar antes de que la JEC resuelva. Nivel A (ABC y 20minutos)",
+      "actores": [
+        {
+          "id": "PP",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.abc.es/espana/jec-abre-nuevo-expediente-intxaurrondo-criticas-feijoo-20261211152744-nt.html",
+        "https://www.20minutos.es/nacional/junta-electoral-abre-un-segundo-expediente-silvia-intxaurrondo-por-sus-criticas-feijoo-ultimo-dia-campana_7072290_0.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-11",
       "titulo": "La Diputación Permanente saliente se reunirá el 22 de diciembre para votar los últimos cuatro decretos ley del Gobierno de Sánchez",
       "que": "La reunión, convocada un día antes de la constitución de las nuevas Cortes, someterá a convalidación los decretos aprobados por el Consejo de Ministros el 24 de noviembre, entre ellos la ampliación de permisos de nacimiento y fallecimiento y la prórroga de las ayudas al transporte público; el orden del día se conocerá más adelante.",
       "lectura": "La convalidación dependerá de la mayoría de la legislatura saliente, no de la surgida el 29N. Nivel A (20minutos y El Español)",
