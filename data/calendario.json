@@ -367,11 +367,11 @@
     },
     {
       "fecha": "2026-12-11",
-      "titulo": "La Junta Electoral Central estudia los recursos sobre Melilla y el voto exterior",
-      "detalle": "La JEC examina los recursos de PP y Vox para anular las elecciones en Melilla, que ya rechazaron las juntas territoriales y cuyo rechazo proponen ahora los letrados de la JEC, y los recursos de Vox contra el escrutinio del voto exterior.",
+      "titulo": "La Junta Electoral Central rechaza los recursos sobre Melilla",
+      "detalle": "La JEC rechaza por unanimidad repetir las elecciones en Melilla e inadmite 12 de las cerca de 50 reclamaciones de Vox sobre el voto exterior; el resto sigue pendiente.",
       "tipo": "legal",
-      "estado": "previsto",
-      "src": "https://www.eldiario.es/politica/letrados-junta-electoral-central-proponen-rechazar-recurso-vox-pp-repetir-elecciones-melilla_1_13728626.html"
+      "estado": "hecho",
+      "src": "https://www.eldiario.es/politica/junta-electoral-rechaza-unanimidad-recurso-vox-pp-repetir-elecciones-melilla_1_13730201.html"
     },
     {
       "fecha": "2026-12-14",
@@ -388,6 +388,14 @@
       "tipo": "politico",
       "estado": "previsto",
       "src": "https://www.eldiario.es/politica/sanchez-pide-posponer-consejo-europeo-diciembre-finales-enero-acuda-feijoo-presidente_1_13727093.html"
+    },
+    {
+      "fecha": "2026-12-22",
+      "titulo": "Última Diputación Permanente del Congreso saliente",
+      "detalle": "Votación de la convalidación de los últimos cuatro decretos ley del Gobierno de Sánchez, un día antes de la constitución de las nuevas Cortes.",
+      "tipo": "politico",
+      "estado": "previsto",
+      "src": "https://www.20minutos.es/nacional/diputacion-permanente-se-reunira-para-votar-los-ultimos-decretos-sanchez-un-dia-antes-formacion-las-nuevas-cortes_7072245_0.html"
     },
     {
       "fecha": "2026-12-23",
