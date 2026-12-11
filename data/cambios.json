@@ -5,9 +5,9 @@
    "fecha": "2026-12-11",
    "items": [
     {
-     "tipo": "nada",
-     "texto": "Sin cambios relevantes respecto al día anterior.",
-     "texto_en": "No relevant changes since the previous day."
+     "tipo": "diario",
+     "texto": "1 movimiento nuevo en el diario. Último: El Constitucional admite a trámite el conflicto del Senado contra el Gobierno por las no comparecencias de Marlaska, Robles y Albares.",
+     "texto_en": "1 new entry in the campaign log (in Spanish)."
     }
    ]
   },

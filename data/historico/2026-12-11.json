@@ -173,8 +173,8 @@
   "PNV": "Idoia Sagastizabal (Bizkaia) y Maribel Vaquero (Gipuzkoa)"
  },
  "diario": {
-  "n": 434,
-  "ultimo": "PP y Vox confirman las primeras reuniones presenciales de sus equipos: avanzan en el programa y aún no han tratado si habrá coalición"
+  "n": 435,
+  "ultimo": "El Constitucional admite a trámite el conflicto del Senado contra el Gobierno por las no comparecencias de Marlaska, Robles y Albares"
  },
  "casas": [
   "40dB 2026-09-02",
@@ -286,8 +286,8 @@
  ],
  "cambios": [
   {
-   "tipo": "nada",
-   "texto": "Sin cambios relevantes respecto al día anterior."
+   "tipo": "diario",
+   "texto": "1 movimiento nuevo en el diario. Último: El Constitucional admite a trámite el conflicto del Senado contra el Gobierno por las no comparecencias de Marlaska, Robles y Albares."
   }
  ]
 }
