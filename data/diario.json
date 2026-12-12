@@ -4,6 +4,22 @@
   "entradas": [
     {
       "fecha": "2026-12-12",
+      "titulo": "Abascal promete en Roma, ante Meloni, un cambio de rumbo «profundo pero tranquilo»: «No nos votaron para ocupar un sitio»",
+      "que": "En Atreju, la fiesta de Hermanos de Italia, el líder de Vox dice que su partido estará «a la altura del momento histórico» tras el 29N y reivindica un eje conservador entre Madrid, Roma y París frente a Bruselas, en plena negociación con el PP para la investidura de Feijóo.",
+      "lectura": "Discurso de posicionamiento: no aclara si Vox entrará en el Gobierno, cuestión que PP y Vox dicen no haber abordado aún. Nivel A (20minutos y ABC)",
+      "actores": [
+        {
+          "id": "VOX",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.20minutos.es/nacional/abascal-afirma-que-no-han-votado-vox-para-ocupar-un-sitio-promete-un-cambio-profundo-pero-tranquilo_7072682_0.html",
+        "https://www.abc.es/espana/abascal-promete-cambio-politico-profundo-tranquilo-votaron-20261212201341-nt.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-12",
       "titulo": "Puigdemont regresa a Cataluña al amparo de la amnistía; el PP lo presenta como «el último ejemplo de la degradación» del Gobierno de Sánchez",
       "que": "El expresidente catalán vuelve este sábado tras la aplicación de la ley de amnistía. Fuentes del PP califican de «irónico» que regrese justo cuando Sánchez deja el Gobierno y sostienen que la ley sirvió para garantizar su investidura con los votos de Junts.",
       "lectura": "El regreso es posible porque la ley de amnistía está en vigor; el PP ha anunciado que la derogará, aunque eso no revertiría los efectos ya aplicados. Nivel A (20minutos y El Mundo)",
