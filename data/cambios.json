@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "dias": [
+  {
+   "fecha": "2026-12-12",
+   "items": [
+    {
+     "tipo": "diario",
+     "texto": "1 movimiento nuevo en el diario. Último: Maíllo pide «cohesión» a IU tras el 29N y aplaza a después de las municipales y autonómicas de mayo un proceso para «refundar» el partido.",
+     "texto_en": "1 new entry in the campaign log (in Spanish)."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-11",
    "items": [
@@ -619,48 +629,6 @@
      "tipo": "diario",
      "texto": "13 movimientos nuevos en el diario. Último: Primer debate de campaña, económico a cuatro en La Sexta: Cuerpo anuncia un «Libro Blanco» del ferrocarril.",
      "texto_en": "13 new entries in the campaign log (in Spanish)."
-    }
-   ]
-  },
-  {
-   "fecha": "2026-11-12",
-   "items": [
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: SW Demoscopia 2026-11-10.",
-     "texto_en": "New poll: SW Demoscopia 2026-11-10."
-    },
-    {
-     "tipo": "media",
-     "texto": "PSOE sube en la media: 28,1 % → 28,4 %.",
-     "delta": 0.3,
-     "partido": "PSOE",
-     "texto_en": "PSOE rises in the poll average: 28.1% → 28.4%."
-    },
-    {
-     "tipo": "escanos",
-     "texto": "PP: proyección de 133 a 131 escaños.",
-     "delta": -2,
-     "partido": "PP",
-     "texto_en": "PP: projection from 133 to 131 seats."
-    },
-    {
-     "tipo": "escanos",
-     "texto": "PSOE: proyección de 114 a 116 escaños.",
-     "delta": 2,
-     "partido": "PSOE",
-     "texto_en": "PSOE: projection from 114 to 116 seats."
-    },
-    {
-     "tipo": "escanos",
-     "texto": "PP+Vox pasa de 199 a 196 escaños proyectados (mayoría: 176).",
-     "delta": -3,
-     "texto_en": "PP+Vox moves from 199 to 196 projected seats (majority: 176)."
-    },
-    {
-     "tipo": "diario",
-     "texto": "8 movimientos nuevos en el diario. Último: Vox presenta su programa para el 29N: «prioridad nacional», «remigración» y militarizar la frontera de Ceuta.",
-     "texto_en": "8 new entries in the campaign log (in Spanish)."
     }
    ]
   }
@@ -2410,6 +2378,32 @@
   },
   {
    "fecha": "2026-12-11",
+   "media": {
+    "PP": 30.7,
+    "PSOE": 28.82,
+    "VOX": 18.28,
+    "SUMAR": 6.45,
+    "PODEMOS": 1.42,
+    "SALF": 1.59
+   },
+   "escanos": {
+    "PP": 129,
+    "PSOE": 118,
+    "VOX": 65,
+    "SUMAR": 8,
+    "PODEMOS": 0
+   },
+   "ppvox": 194,
+   "probs": {
+    "pp_vox": 87.5,
+    "pp_solo": 0.0,
+    "psoe_bloque": 9.4,
+    "bloqueo": 3.1
+   },
+   "n_encuestas": 107
+  },
+  {
+   "fecha": "2026-12-12",
    "media": {
     "PP": 30.7,
     "PSOE": 28.82,
