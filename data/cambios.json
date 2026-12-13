@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "dias": [
+  {
+   "fecha": "2026-12-13",
+   "items": [
+    {
+     "tipo": "diario",
+     "texto": "1 movimiento nuevo en el diario. Último: Feijóo pedirá a Sánchez en la reunión del lunes en La Moncloa que designe un equipo para el traspaso de poderes.",
+     "texto_en": "1 new entry in the campaign log (in Spanish)."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-12",
    "items": [
@@ -587,48 +597,6 @@
      "tipo": "diario",
      "texto": "5 movimientos nuevos en el diario. Último: El PSOE cancela el acto de campaña de Sánchez con Lula del lunes por una afonía del presidente brasileño.",
      "texto_en": "5 new entries in the campaign log (in Spanish)."
-    }
-   ]
-  },
-  {
-   "fecha": "2026-11-13",
-   "items": [
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: 40dB 2026-11-12.",
-     "texto_en": "New poll: 40dB 2026-11-12."
-    },
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: SW Demoscopia 2026-11-12.",
-     "texto_en": "New poll: SW Demoscopia 2026-11-12."
-    },
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: Sigma Dos 2026-11-11.",
-     "texto_en": "New poll: Sigma Dos 2026-11-11."
-    },
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: Sigma Dos 2026-11-12.",
-     "texto_en": "New poll: Sigma Dos 2026-11-12."
-    },
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: Winston 2026-11-08.",
-     "texto_en": "New poll: Winston 2026-11-08."
-    },
-    {
-     "tipo": "escanos",
-     "texto": "PP: proyección de 131 a 129 escaños.",
-     "delta": -2,
-     "partido": "PP",
-     "texto_en": "PP: projection from 131 to 129 seats."
-    },
-    {
-     "tipo": "diario",
-     "texto": "13 movimientos nuevos en el diario. Último: Primer debate de campaña, económico a cuatro en La Sexta: Cuerpo anuncia un «Libro Blanco» del ferrocarril.",
-     "texto_en": "13 new entries in the campaign log (in Spanish)."
     }
    ]
   }
@@ -2404,6 +2372,32 @@
   },
   {
    "fecha": "2026-12-12",
+   "media": {
+    "PP": 30.7,
+    "PSOE": 28.82,
+    "VOX": 18.28,
+    "SUMAR": 6.45,
+    "PODEMOS": 1.42,
+    "SALF": 1.59
+   },
+   "escanos": {
+    "PP": 129,
+    "PSOE": 118,
+    "VOX": 65,
+    "SUMAR": 8,
+    "PODEMOS": 0
+   },
+   "ppvox": 194,
+   "probs": {
+    "pp_vox": 87.5,
+    "pp_solo": 0.0,
+    "psoe_bloque": 9.4,
+    "bloqueo": 3.1
+   },
+   "n_encuestas": 107
+  },
+  {
+   "fecha": "2026-12-13",
    "media": {
     "PP": 30.7,
     "PSOE": 28.82,
