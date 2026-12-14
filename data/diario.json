@@ -1,7 +1,34 @@
 {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "nota": "Diario de campaña: cada movimiento con una lectura de a quién favorece y por qué. 'impacto' va de -2 (muy negativo) a +2 (muy positivo) para el actor señalado; es una lectura (C), no un dato.",
  "entradas": [
+  {
+   "fecha": "2026-12-14",
+   "titulo": "Sánchez y Feijóo acuerdan en La Moncloa una comisión para el traspaso de poderes, con Bolaños y Rubio por el Gobierno, Ezcurra y Varela por el PP, y un representante de Vox",
+   "que": "En una reunión de algo más de dos horas, la primera entre ambos en 21 meses, Sánchez se compromete a responder a todas las peticiones de información «dentro del marco de la legalidad», salvo lo relativo a Seguridad Nacional y el CNI hasta la investidura. Feijóo pide información prioritaria sobre el próximo Consejo Europeo, Gibraltar, Marruecos, el Consejo de Asuntos Exteriores de la UE, los Presupuestos y los próximos Consejos de Ministros, e invita a Vox a sumarse a la comisión; Abascal acepta y designará a una persona.",
+   "lectura": "Ambas partes califican el encuentro de «cordial» y con «normalidad institucional»; el traspaso pasa a la vía técnica. Nivel A (elDiario.es, El Mundo y El Español; nota de La Moncloa)",
+   "actores": [
+    {
+     "id": "PSOE",
+     "impacto": 0
+    },
+    {
+     "id": "PP",
+     "impacto": 0
+    },
+    {
+     "id": "VOX",
+     "impacto": 0
+    }
+   ],
+   "src": [
+    "https://www.eldiario.es/politica/sanchez-confirma-feijoo-bolanos-diego-rubio-seran-coordinen-traspaso-poderes_1_13734615.html",
+    "https://www.elmundo.es/espana/2026/12/14/6b1fcf19fc6c833a408b4594.html",
+    "https://www.elespanol.com/espana/politica/20261214/feijoo-exige-sanchez-moncloa-informacion-cuentas-gibraltar-invasion-ceuta-sahara/1003744493703_0.html",
+    "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
+    "https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2026/141226-sanchez-reuni-n-feijoo.aspx"
+   ]
+  },
   {
    "fecha": "2026-12-13",
    "titulo": "Feijóo pedirá a Sánchez en la reunión del lunes en La Moncloa que designe un equipo para el traspaso de poderes",
