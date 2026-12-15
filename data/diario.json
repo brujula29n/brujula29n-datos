@@ -4,6 +4,26 @@
   "entradas": [
     {
       "fecha": "2026-12-14",
+      "titulo": "Sánchez no se compromete a renunciar al indulto del ex fiscal general García Ortiz pese a la petición de Feijóo en La Moncloa",
+      "que": "Según fuentes del Ejecutivo citadas por elDiario.es, el Gobierno en funciones mantiene su plan de indultar la pena de dos años de inhabilitación de Álvaro García Ortiz antes de que acabe la legislatura; la propuesta de Justicia está concluida con los informes preceptivos, pero no hay fecha oficial. Feijóo le pidió en la reunión que no lo hiciera por ir, a su juicio, «en contra del resultado electoral», y Sánchez evitó prometerlo.",
+      "lectura": "El indulto es competencia del Consejo de Ministros también en funciones; hasta que se apruebe y se publique en el BOE es una intención anunciada por fuentes del Gobierno. Nivel A (elDiario.es y El Mundo)",
+      "actores": [
+        {
+          "id": "PSOE",
+          "impacto": 0
+        },
+        {
+          "id": "PP",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.eldiario.es/politica/sanchez-ignora-exigencia-feijoo-mantiene-plan-indultar-ex-fiscal-general_1_13736015.html",
+        "https://www.elmundo.es/espana/2026/12/14/6b20304cfdddff4a458b45bb.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-14",
       "titulo": "Vox avisa de que no entrará en el Gobierno «si es el Partido Popular Europeo quien decide las políticas del PP» y niega haber pedido ningún ministerio",
       "que": "En un mensaje en X, Vox rechaza el acuerdo del PPE con los socialdemócratas en el Parlamento Europeo y responde a informaciones según las cuales el PPE rechaza que Vox ocupe Exteriores: «No hemos pedido ningún ministerio». Horas antes había aceptado designar a un representante en la comisión de traspaso de poderes.",
       "lectura": "Movimiento de presión en una negociación todavía abierta; no hay acuerdo firmado sobre programa ni sobre la fórmula de Gobierno. Nivel A (elDiario.es y ABC)",
