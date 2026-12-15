@@ -4,6 +4,22 @@
   "entradas": [
     {
       "fecha": "2026-12-15",
+      "titulo": "Delcy Rodríguez advierte a Feijóo que «no ponga en riesgo las inversiones españolas» en Venezuela y pide a la UE retirar el debate sobre sus sanciones",
+      "que": "En el aniversario del PSUV, la presidenta encargada de Venezuela responde al líder del PP tras el aplazamiento de la votación europea sobre sus sanciones: «No estoy para extorsiones». Ordena a su canciller trasladar al representante de la UE que retire esa discusión. El PP replica con dureza por boca de Álvarez de Toledo.",
+      "lectura": "Primer choque diplomático directo con el futuro Gobierno antes de la investidura; la decisión sobre las sanciones corresponde al Consejo de la UE. Nivel A (El Mundo y 20minutos)",
+      "actores": [
+        {
+          "id": "PP",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.elmundo.es/espana/2026/12/15/6b218a70e85ececc2d8b458c.html",
+        "https://www.20minutos.es/internacional/delcy-rodriguez-advierte-feijoo-que-no-ponga-riesgo-las-inversiones-espanolas-venezuela_7073942_0.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-15",
       "titulo": "Vox recurre ante el Tribunal Supremo los resultados del 29N en Melilla y pide repetir allí las elecciones en tres meses",
       "que": "Tras el rechazo de la Junta Electoral Central, Vox presenta un recurso contencioso-electoral contra los resultados proclamados al Congreso y al Senado. Alega el aumento del voto del PSOE, también en el voto exterior, y una movilización inusual de votantes desde Marruecos.",
       "lectura": "El Supremo debe resolver; hasta entonces el resultado proclamado en Melilla sigue vigente. La JEC no apreció indicios suficientes de fraude. Nivel A (elDiario.es y El Mundo)",
