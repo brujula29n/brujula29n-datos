@@ -4,6 +4,22 @@
   "entradas": [
     {
       "fecha": "2026-12-16",
+      "titulo": "Ada Colau será la presidenta y portavoz del Grupo Plurinacional Frente Amplio en el Congreso",
+      "que": "Los partidos de la coalición (Comuns, Más Madrid, IU, Movimiento Sumar, Ara Més, Chunta Aragonesista y Verdes Equo) acuerdan en su primera reunión con los diputados electos que Colau dirija el grupo, que salvo cambios tendrá 10 miembros tras la salida de Compromís. Colau promete no dar «ni un minuto de tregua» a un Gobierno de PP y Vox; los papeles de Emilio Delgado y del resto de partidos quedan pendientes.",
+      "lectura": "Organización parlamentaria previa a la constitución de las Cortes el 23 de diciembre. Nivel A (El Mundo y 20minutos)",
+      "actores": [
+        {
+          "id": "SUMAR",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.elmundo.es/espana/2026/12/16/6b22db9d21efa0fd518b4590.html",
+        "https://www.20minutos.es/nacional/colau-sera-portavoz-congreso-un-frente-amplio-que-buscara-atraer-votantes-pp-vox-perjudicados-por-sus-politicas_7074468_0.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-16",
       "titulo": "Los equipos de traspaso del Gobierno y del PP celebrarán su primera reunión el jueves 17; el PP incorpora a Bravo, Nadal y Castro para economía y política exterior",
       "que": "Rubio y Bolaños se reunirán con Ezcurra y Varela en La Moncloa para ordenar la entrega de documentación. El PP pedirá informes de ejecución y estado del gasto para preparar los Presupuestos de 2027, e información sobre el próximo Consejo Europeo y el marco financiero de la UE. Juan Bravo y Alberto Nadal se ocuparán de los asuntos económicos y de infraestructuras, e Ildefonso Castro de la política internacional. Vox confirma que acudirá a la reunión y designa como interlocutora a Montserrat Lluis.",
       "lectura": "El traspaso entra en fase técnica; los nombres del PP no implican nombramientos en el futuro Gobierno. Nivel A (El Mundo y 20minutos)",
