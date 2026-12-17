@@ -4,6 +4,22 @@
   "entradas": [
     {
       "fecha": "2026-12-17",
+      "titulo": "La Junta Electoral Central no aprecia delito en el mensaje de Ester Muñoz con la papeleta del PP el 29N y corrige a la Junta de León",
+      "que": "Estima en parte el recurso de la portavoz del PP contra el acuerdo de la Junta Electoral Provincial de León, que había trasladado a la Fiscalía la denuncia del Frente Amplio por un mensaje en redes sociales el día de la votación. La JEC no ve «una conducta con relevancia penal», pero deja que la junta provincial valore si procede una sanción administrativa.",
+      "lectura": "Se descarta la vía penal; queda abierta solo la posible sanción administrativa. Nivel A (El Mundo y elDiario.es)",
+      "actores": [
+        {
+          "id": "PP",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.elmundo.es/espana/2026/12/17/6b2400fee4d4d8b34b8b45a5.html",
+        "https://www.eldiario.es/politica/junta-electoral-central-corrige-leon-descarta-denunciar-ester-munoz-pedir-voto-29n_1_13744600.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-17",
       "titulo": "Pérez Dolset niega por escrito ante el juez Pedraz haberse reunido con Sánchez en La Moncloa, pese a los mensajes que recoge la UCO",
       "que": "En un escrito de 166 páginas, el empresario investigado en el caso Leire Díez sostiene que nunca ha estado en La Moncloa ni se ha reunido con el presidente en funciones. Su versión contradice los mensajes suyos que la UCO incluyó en el informe en que apreciaba indicios sobre Sánchez. Dolset está citado a declarar como investigado el 13 de enero.",
       "lectura": "Es la versión de la defensa de un investigado; el juez no ha decidido investigar a Sánchez, que se presume inocente, como el resto. Nivel A (ABC y El Español)",
