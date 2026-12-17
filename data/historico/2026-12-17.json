@@ -173,8 +173,8 @@
   "PNV": "Idoia Sagastizabal (Bizkaia) y Maribel Vaquero (Gipuzkoa)"
  },
  "diario": {
-  "n": 458,
-  "ultimo": "La Junta Electoral Central no aprecia delito en el mensaje de Ester Muñoz con la papeleta del PP el 29N y corrige a la Junta de León"
+  "n": 459,
+  "ultimo": "Primera reunión de traspaso en La Moncloa: PP y Vox salen sin documentación y acuerdan reuniones técnicas de economía y política exterior el martes 22"
  },
  "casas": [
   "40dB 2026-09-02",
@@ -287,7 +287,7 @@
  "cambios": [
   {
    "tipo": "diario",
-   "texto": "4 movimientos nuevos en el diario. Último: La Junta Electoral Central no aprecia delito en el mensaje de Ester Muñoz con la papeleta del PP el 29N y corrige a la Junta de León."
+   "texto": "5 movimientos nuevos en el diario. Último: Primera reunión de traspaso en La Moncloa: PP y Vox salen sin documentación y acuerdan reuniones técnicas de economía y política exterior el martes 22."
   }
  ]
 }

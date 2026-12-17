@@ -4,6 +4,30 @@
   "entradas": [
     {
       "fecha": "2026-12-17",
+      "titulo": "Primera reunión de traspaso en La Moncloa: PP y Vox salen sin documentación y acuerdan reuniones técnicas de economía y política exterior el martes 22",
+      "que": "En unos 80 minutos, Rubio y Bolaños se reunieron con Ezcurra, Varela y, por primera vez, Montserrat Lluis (Vox). El Gobierno prepara dosieres por áreas; PP y Vox dicen no haber recibido el documento de 50 folios anunciado y pidieron expresamente que no se indulte a García Ortiz, sin obtener respuesta. Ambas partes describen el encuentro como cordial.",
+      "lectura": "El traspaso avanza en lo formal pero sin entrega de documentos por ahora. Nivel A (El Mundo y 20minutos)",
+      "actores": [
+        {
+          "id": "PP",
+          "impacto": 0
+        },
+        {
+          "id": "VOX",
+          "impacto": 0
+        },
+        {
+          "id": "PSOE",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.elmundo.es/espana/2026/12/17/6b24175e21efa0c8088b457d.html",
+        "https://www.20minutos.es/nacional/las-primeras-imagenes-reunion-para-traspaso-poderes-que-se-celebra-moncloa_7074937_0.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-17",
       "titulo": "La Junta Electoral Central no aprecia delito en el mensaje de Ester Muñoz con la papeleta del PP el 29N y corrige a la Junta de León",
       "que": "Estima en parte el recurso de la portavoz del PP contra el acuerdo de la Junta Electoral Provincial de León, que había trasladado a la Fiscalía la denuncia del Frente Amplio por un mensaje en redes sociales el día de la votación. La JEC no ve «una conducta con relevancia penal», pero deja que la junta provincial valore si procede una sanción administrativa.",
       "lectura": "Se descarta la vía penal; queda abierta solo la posible sanción administrativa. Nivel A (El Mundo y elDiario.es)",
