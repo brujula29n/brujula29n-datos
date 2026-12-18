@@ -5,9 +5,9 @@
    "fecha": "2026-12-18",
    "items": [
     {
-     "tipo": "nada",
-     "texto": "Sin cambios relevantes respecto al día anterior.",
-     "texto_en": "No relevant changes since the previous day."
+     "tipo": "diario",
+     "texto": "1 movimiento nuevo en el diario. Último: La investigación de la Fiscalía Europea sobre los asistentes de Vox alcanza al diputado José María Sánchez, que figura como asistente local de la delegación de Buxadé.",
+     "texto_en": "1 new entry in the campaign log (in Spanish)."
     }
    ]
   },

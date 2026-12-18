@@ -173,8 +173,8 @@
   "PNV": "Idoia Sagastizabal (Bizkaia) y Maribel Vaquero (Gipuzkoa)"
  },
  "diario": {
-  "n": 459,
-  "ultimo": "Primera reunión de traspaso en La Moncloa: PP y Vox salen sin documentación y acuerdan reuniones técnicas de economía y política exterior el martes 22"
+  "n": 460,
+  "ultimo": "La investigación de la Fiscalía Europea sobre los asistentes de Vox alcanza al diputado José María Sánchez, que figura como asistente local de la delegación de Buxadé"
  },
  "casas": [
   "40dB 2026-09-02",
@@ -286,8 +286,8 @@
  ],
  "cambios": [
   {
-   "tipo": "nada",
-   "texto": "Sin cambios relevantes respecto al día anterior."
+   "tipo": "diario",
+   "texto": "1 movimiento nuevo en el diario. Último: La investigación de la Fiscalía Europea sobre los asistentes de Vox alcanza al diputado José María Sánchez, que figura como asistente local de la delegación de Buxadé."
   }
  ]
 }
