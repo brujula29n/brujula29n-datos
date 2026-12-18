@@ -4,6 +4,30 @@
   "entradas": [
     {
       "fecha": "2026-12-18",
+      "titulo": "El Gobierno en funciones envía a PP y Vox 28 documentos (2.200 páginas) para el traspaso de poderes, sin los informes del CNI",
+      "que": "Un día después de la primera reunión, el Ejecutivo remite información sobre el próximo Consejo Europeo y el marco financiero de la UE, Gibraltar, Ceuta, los Presupuestos y el Consejo de Ministros del lunes, y asegura responder a todas las peticiones salvo los informes del CNI. No aclara si ese Consejo aprobará el indulto a García Ortiz.",
+      "lectura": "Se desbloquea la entrega de documentación que PP y Vox echaban en falta; lo reservado (CNI) queda para después de la investidura. Nivel A (20minutos y El Mundo)",
+      "actores": [
+        {
+          "id": "PSOE",
+          "impacto": 0
+        },
+        {
+          "id": "PP",
+          "impacto": 0
+        },
+        {
+          "id": "VOX",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.20minutos.es/nacional/gobierno-funciones-remite-pp-vox-28-documentos-2-200-paginas-respuesta-las-peticiones-para-traspaso-poderes_7075540_0.html",
+        "https://www.elmundo.es/espana/2026/12/18/6b25726fe9cf4a52798b4587.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-18",
       "titulo": "Juanfran Serrano, exadjunto de Santos Cerdán, renuncia a su escaño por Jaén y deja la política",
       "que": "El número 2 de la lista del PSOE por Jaén, reelegido el 29N, anuncia que se incorpora al sector privado. Fue secretario de Organización adjunto hasta julio de 2025 y después secretario de Política Municipal hasta la dimisión de Sánchez. Su escaño pasará al siguiente de la lista.",
       "lectura": "No cambia el reparto de escaños: el PSOE mantiene el asiento con el siguiente candidato. Nivel A (El Mundo y 20minutos)",
