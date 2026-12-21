@@ -4,6 +4,22 @@
   "entradas": [
     {
       "fecha": "2026-12-21",
+      "titulo": "El PSOE mantiene a Patxi López y Juan Espadas como portavoces, Armengol replicará a Feijóo en la investidura y la fecha del congreso queda para después",
+      "que": "Tras reunirse con los barones territoriales, la gestora confirma la continuidad de los portavoces en Congreso y Senado, con Rebeca Torró y Raquel Sánchez como adjuntas. Armengol dará la réplica a Feijóo en el debate de investidura. La fecha del congreso extraordinario que elegirá al sucesor de Sánchez se aplaza hasta después de la investidura.",
+      "lectura": "Organización de la oposición socialista para la nueva legislatura; el liderazgo definitivo sigue sin fecha. Nivel A (elDiario.es y El Mundo)",
+      "actores": [
+        {
+          "id": "PSOE",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.eldiario.es/politica/armengol-decide-mantener-patxi-lopez-juan-espadas-portavoces-psoe-congreso-senado_1_13751680.html",
+        "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-21",
       "titulo": "La Audiencia de Madrid aprecia «deficiencias» en el sumario del caso Begoña Gómez y pide subsanarlas antes del juicio con jurado",
       "que": "El tribunal ordena al juzgado del juez Peinado corregir la foliación, expurgar las declaraciones incorporadas y ajustar la documentación a lo que permite la ley del jurado. Hasta entonces no admitirá la personación de las partes en el juicio por presunta malversación y tráfico de influencias.",
       "lectura": "Trámite procesal que retrasa el juicio; Begoña Gómez se presume inocente. Nivel A (elDiario.es y 20minutos)",
