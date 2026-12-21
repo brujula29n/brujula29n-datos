@@ -4,6 +4,22 @@
   "entradas": [
     {
       "fecha": "2026-12-21",
+      "titulo": "La Audiencia de Madrid aprecia «deficiencias» en el sumario del caso Begoña Gómez y pide subsanarlas antes del juicio con jurado",
+      "que": "El tribunal ordena al juzgado del juez Peinado corregir la foliación, expurgar las declaraciones incorporadas y ajustar la documentación a lo que permite la ley del jurado. Hasta entonces no admitirá la personación de las partes en el juicio por presunta malversación y tráfico de influencias.",
+      "lectura": "Trámite procesal que retrasa el juicio; Begoña Gómez se presume inocente. Nivel A (elDiario.es y 20minutos)",
+      "actores": [
+        {
+          "id": "PSOE",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.eldiario.es/politica/audiencia-provincial-ve-deficiencias-sumario-juez-peinado-begona-gomez-pide-corregirlas_1_13750590.html",
+        "https://www.20minutos.es/nacional/audiencia-madrid-pide-juzgado-caso-begona-gomez-corregir-deficiencias-sumario-antes-juicio_7076203_0.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-21",
       "titulo": "PP y Vox cierran su primer acuerdo tras el 29N: el PP presidirá el Congreso y el Senado y Vox tendrá puestos en ambas Mesas",
       "que": "Según fuentes de ambos partidos, sumarán mayoría en las Mesas que se elegirán el miércoles 23, en la constitución de las Cortes. Vox tendría al menos una vicepresidencia y una secretaría en la del Congreso. Los nombres de los candidatos a presidir las Cámaras no se han hecho públicos.",
       "lectura": "Primer pacto formal de la negociación; el programa de gobierno y la entrada de Vox en el Ejecutivo siguen abiertos. Nivel A (elDiario.es y ABC)",
