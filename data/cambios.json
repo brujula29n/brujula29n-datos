@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "dias": [
+  {
+   "fecha": "2026-12-21",
+   "items": [
+    {
+     "tipo": "diario",
+     "texto": "1 movimiento nuevo en el diario. Último: El Consejo de Ministros en funciones concede un indulto parcial al ex fiscal general García Ortiz por «justicia y equidad».",
+     "texto_en": "1 new entry in the campaign log (in Spanish)."
+    }
+   ]
+  },
   {
    "fecha": "2026-12-20",
    "items": [
@@ -352,41 +362,6 @@
     {
      "tipo": "diario",
      "texto": "4 movimientos nuevos en el diario. Último: Exministros del primer Gobierno de Felipe González piden el voto para Sánchez y Bono reprocha a González su anunciado voto en blanco.",
-     "texto_en": "4 new entries in the campaign log (in Spanish)."
-    }
-   ]
-  },
-  {
-   "fecha": "2026-11-20",
-   "items": [
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: 40dB 2026-11-20.",
-     "texto_en": "New poll: 40dB 2026-11-20."
-    },
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: Data10 2026-11-20.",
-     "texto_en": "New poll: Data10 2026-11-20."
-    },
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: More in Common 2026-11-19.",
-     "texto_en": "New poll: More in Common 2026-11-19."
-    },
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: Sigma Dos 2026-11-19.",
-     "texto_en": "New poll: Sigma Dos 2026-11-19."
-    },
-    {
-     "tipo": "encuesta",
-     "texto": "Nueva encuesta: Sondaxe 2026-11-18.",
-     "texto_en": "New poll: Sondaxe 2026-11-18."
-    },
-    {
-     "tipo": "diario",
-     "texto": "4 movimientos nuevos en el diario. Último: El Supremo ordena que ninguno de los 163.355 nacionalizados por la ley de nietos figure en el censo del 29N, salvo 901 con certificado consular.",
      "texto_en": "4 new entries in the campaign log (in Spanish)."
     }
    ]
@@ -2345,6 +2320,32 @@
   },
   {
    "fecha": "2026-12-20",
+   "media": {
+    "PP": 30.7,
+    "PSOE": 28.82,
+    "VOX": 18.28,
+    "SUMAR": 6.45,
+    "PODEMOS": 1.42,
+    "SALF": 1.59
+   },
+   "escanos": {
+    "PP": 129,
+    "PSOE": 118,
+    "VOX": 65,
+    "SUMAR": 8,
+    "PODEMOS": 0
+   },
+   "ppvox": 194,
+   "probs": {
+    "pp_vox": 87.5,
+    "pp_solo": 0.0,
+    "psoe_bloque": 9.4,
+    "bloqueo": 3.1
+   },
+   "n_encuestas": 107
+  },
+  {
+   "fecha": "2026-12-21",
    "media": {
     "PP": 30.7,
     "PSOE": 28.82,
