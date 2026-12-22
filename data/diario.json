@@ -4,6 +4,30 @@
   "entradas": [
     {
       "fecha": "2026-12-21",
+      "titulo": "El PSOE cede a ERC un puesto en la Mesa del Congreso y al Frente Amplio otro en la del Senado en un pacto de la izquierda",
+      "que": "Los socialistas acuerdan con el resto de formaciones de izquierda unas «mesas plurales»: de los cuatro puestos que optan a lograr en el Congreso, uno será para ERC, y de los tres del Senado, uno para el Frente Amplio. Las Mesas se eligen el miércoles 23 en la sesión constitutiva.",
+      "lectura": "El pacto no altera la mayoría de PP y Vox en ambas Mesas. Nivel A (elDiario.es y 20minutos)",
+      "actores": [
+        {
+          "id": "PSOE",
+          "impacto": 0
+        },
+        {
+          "id": "ERC",
+          "impacto": 0
+        },
+        {
+          "id": "SUMAR",
+          "impacto": 0
+        }
+      ],
+      "src": [
+        "https://www.eldiario.es/politica/izquierdas-pactan-mesas-psoe-cede-puesto-congreso-erc-senado-frente-amplio_1_13752304.html",
+        "https://www.20minutos.es/nacional/psoe-pacta-ceder-un-puesto-erc-mesa-congreso-otro-frente-amplio-senado_7076451_0.html"
+      ]
+    },
+    {
+      "fecha": "2026-12-21",
       "titulo": "El PSOE mantiene a Patxi López y Juan Espadas como portavoces, Armengol replicará a Feijóo en la investidura y la fecha del congreso queda para después",
       "que": "Tras reunirse con los barones territoriales, la gestora confirma la continuidad de los portavoces en Congreso y Senado, con Rebeca Torró y Raquel Sánchez como adjuntas. Armengol dará la réplica a Feijóo en el debate de investidura. La fecha del congreso extraordinario que elegirá al sucesor de Sánchez se aplaza hasta después de la investidura.",
       "lectura": "Organización de la oposición socialista para la nueva legislatura; el liderazgo definitivo sigue sin fecha. Nivel A (elDiario.es y El Mundo)",
@@ -57,7 +81,7 @@
     {
       "fecha": "2026-12-21",
       "titulo": "El Consejo de Ministros en funciones concede un indulto parcial al ex fiscal general García Ortiz por «justicia y equidad»",
-      "que": "El Gobierno reduce a un mes la inhabilitación para el cargo de fiscal general que le impuso el Tribunal Supremo por revelación de datos reservados; el mes contará desde la publicación del real decreto en el BOE. La multa y la indemnización a Alberto González Amador se mantienen. El Ejecutivo sostiene que actuó para «preservar el prestigio» de la Fiscalía y que la condena fue «desproporcionada». González Amador anuncia recurso ante el Supremo; Feijóo lo califica de «desprecio» a la Justicia.",
+      "que": "El Gobierno reduce a un mes la inhabilitación para el cargo de fiscal general que le impuso el Tribunal Supremo por revelación de datos reservados; el mes contará desde la publicación del real decreto en el BOE. La multa y la indemnización a Alberto González Amador se mantienen. El Ejecutivo sostiene que actuó para «preservar el prestigio» de la Fiscalía y que la condena fue «desproporcionada». González Amador anuncia recurso ante el Supremo; Feijóo lo califica de «desprecio» a la Justicia. El BOE publica el real decreto el 22 de diciembre, por lo que el mes de inhabilitación empieza a contar desde el día 23.",
       "lectura": "Es el último gran acto del Gobierno saliente antes de la constitución de las Cortes; su eficacia queda pendiente del BOE y del posible recurso. Nivel A (elDiario.es, El Mundo y ABC)",
       "actores": [
         {
@@ -72,7 +96,8 @@
       "src": [
         "https://www.eldiario.es/politica/gobierno-indulta-ex-fiscal-general-afirma-actuo-preservar-prestigio-fiscalia_1_13749941.html",
         "https://www.elmundo.es/espana/2026/12/21/6b28f362fc6c83be538b458a.html",
-        "https://www.abc.es/espana/claves-indulto-parcial-fiscal-general-garcia-ortiz-20261221104514-nt.html"
+        "https://www.abc.es/espana/claves-indulto-parcial-fiscal-general-garcia-ortiz-20261221104514-nt.html",
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26887"
       ]
     },
     {
